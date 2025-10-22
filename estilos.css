@@ -1,0 +1,114 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #00111a, #002b40);
+    color: #fff;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.titulo {
+    margin: 25px 0;
+    color: #4fc3f7;
+    text-shadow: 0 0 10px #4fc3f7, 0 0 20px #0288d1;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.imagen {
+    width: 330px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(79, 195, 247, 0.4);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.imagen:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(79, 195, 247, 0.7);
+}
+
+/* Panel emergente */
+.panel {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 10, 20, 0.95);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.contenido {
+    background: #012840;
+    border-radius: 15px;
+    padding: 30px;
+    width: 420px;
+    box-shadow: 0 0 25px rgba(79, 195, 247, 0.4);
+    text-align: left;
+    animation: aparecer 0.5s ease;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.contenido h2 {
+    color: #81d4fa;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.contenido ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.contenido li {
+    color: #d0d0d0;
+    margin: 8px 0;
+    line-height: 1.4;
+    position: relative;
+}
+
+.contenido li::before {
+    content: "⚽";
+    color: #00e676;
+    margin-right: 8px;
+}
+
+.contenido img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+    border: 2px solid #0288d1;
+}
+
+button {
+    display: block;
+    margin: 20px auto 0;
+    background: linear-gradient(135deg, #0288d1, #4fc3f7);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #4fc3f7, #0288d1);
+    transform: scale(1.07);
+}
